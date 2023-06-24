@@ -80,3 +80,6 @@ export const localhostCouncilConfig: CouncilConfig = {
 
 
 5. `council-kit (main)> yarn workspace council-ui dev`
+
+6. add another local hardhat chain with port 8888
+
