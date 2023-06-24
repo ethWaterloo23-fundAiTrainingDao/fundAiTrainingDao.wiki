@@ -1,6 +1,8 @@
 
 deploy steps
 
+0. `git clone git@github.com:ethWaterloo23-fundAiTrainingDao/fundAiTrainingDao.git` , `yarn`, `yarn build`
+
 1. `council-kit (main)> yarn workspace @council/cli council server -p 8888`
 
 2. `council-kit (main)> yarn workspace @council/cli council` > `deploy` > `simple` > `localhost` > `http://127.0.0.1:8888`> the key from the server > >>>>> lag = 100 > > > >
@@ -77,4 +79,4 @@ export const localhostCouncilConfig: CouncilConfig = {
 ```
 
 
-5. 
+5. `council-kit (main)> yarn workspace council-ui dev`
