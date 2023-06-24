@@ -1,8 +1,10 @@
 in addition to the video Hey! https://youtu.be/MF9LvktaVQs?t=10658. also need to modify addresses in `apps/council-ui/src/config/localhost.ts`
 
-by taking the addresses of core voting and proxy locking vaults from the deployment and putting them into import { CouncilConfig } from "src/config/CouncilConfig";
+by taking the addresses of core voting and proxy locking vaults from the deployment and putting them into 
 
 ```solidity
+import { CouncilConfig } from "src/config/CouncilConfig";
+
 export const localhostCouncilConfig: CouncilConfig = {
   version: "",
   chainId: 31337,
